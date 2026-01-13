@@ -20,7 +20,7 @@ Hi There!!
 -Iwc if I am sitting/talking with friends <3
 
 
-Uhh all hail Paris or smth !! I love him fuck you Philoctetes!!!! >:(
+I love Paris fuck you Philoctetes!!!! >:(
 
 
 <p align="center">
@@ -35,7 +35,7 @@ Pls just say if it bothers you tyy <33 /gen
 
 <img width="828" height="828" alt="image" src="https://github.com/user-attachments/assets/4eb83056-e2fe-47bf-8f0c-0587c764aceb" />
 
-Cough I really like Dionysus... yeah..
+New to HelPol gulp....
 
 <p align="center">⭐ thanks for reading my scroll ⭐</p>
 
