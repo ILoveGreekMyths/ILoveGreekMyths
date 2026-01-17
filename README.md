@@ -3,14 +3,15 @@ Hi There!!
 
 ## ✨ About Me
 - 🔮 Minor (iwc)
+- 🇬🇷 Fictionkin- Paris/Aeneas..
 - 🎮 Plays: Roblox, PonyTown
 - 🏛 Loves Greek mythology (obviously)
 - 🗨️ tone tags appreciated <3
 
 ## 🚫 DNI
--TSOA fans (DNI/iwc..)
+-TSOA fans (DNI/iwec..)
 
--Shippers (Iwec... I voice ships I don't like !!)
+-I don't really care about ships as long as its not inc3st..
 
 ## Int ✅️
 -If I am sitting alone, feel free to int
@@ -19,8 +20,6 @@ Hi There!!
 
 -Iwc if I am sitting/talking with friends <3
 
-
-I love Paris fuck you Philoctetes!!!! >:(
 
 
 <p align="center">
